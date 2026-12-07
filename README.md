@@ -135,8 +135,7 @@ CI pipeline (GitHub Actions) runs the build + both suites on every push/PR to `m
 
 ## Modules added for the portfolio
 
-A focused subset of features, chosen to be defensible in depth during a
-technical interview rather than covering the full scope of a startup.
+Core production modules engineered for the initial GCC market launch—focusing on AI-assisted request validation, anti-leakage marketplace protection, deterministic job state transitions, and role-based security.
 
 **1. AI layer (Gemini, free tier)** — two concrete uses in the flow, not a
 generic chatbot: on the client side it detects missing information in a
@@ -179,7 +178,7 @@ request descriptions) on user request ("🌐 Translate" → "View original"),
 with DB-side caching keyed on (text hash, target language): the same
 translation never calls the AI twice. The original text is never overwritten.
 
-### Future roadmap (out of scope here, by choice)
+### Post-MVP Product Roadmap (Phase 2)
 
 Professional app/authentication (`ARTISAN` role), reliability score, regulated
 escrow, advanced AI modules (photo analysis via a vision model), monetization.
